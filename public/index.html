@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><h2>Science Fair Project</h2></nav>
+
+<div id="leaderboard">
+    <img src="/atami_ad.webp">
+</div>
+<section id="content">
+    <section id="left_gutter">
+
+    </section>
+    <section id="article">
+        <h1>Why do we yawn?</h1>
+
+        <p>Christian Agudelo, a neurologist at the University of Miami, provides some insights on why we do and whether it is contagious.</p>
+
+        <img id="gif" src="https://news.miami.edu/_assets/images-stories/2025/05/cat-yawn-hero-940x529.gif">
+
+        <p>It is an instinct. All animals do it. Cats are particularly good at it. </p>
+        <p>We all yawn. Whether we want to or not. We open our mouths and try to swallow air, or at least that is how it seems. But why do we do it? Is it because we need sleep, or are we hungry or bored? Some experts even say that fetuses yawn. </p>
+        <p>There are no definitive studies on why humans yawn. But Dr. Christian Agudelo, an assistant professor of clinical neurology at the University of Miami Miller School of Medicine and co-director of education for the Evelyn F. McKnight Brain Institute, explored the possible reasons for this phenomenon.</p>
+
+        <h2>What is a yawn?</h2>
+
+        <p>Yawning is involuntary. Once it starts, we are yawning. It starts with a deep inhalation, our jaw drops, and we take a deep breath and then we stop breathing. It takes seconds. There is a longer than normal pause before we exhale. Your eyes close and then you exhale the air. Everybody does it. There is an audible gasp sometimes but not always. It is very weird. </p>
+
+        <div id="large_rectangle">
+            <img src="/suwanee_social_ad.webp">
+        </div>
+
+        <h2>Does everyone yawn?</h2>
+
+        <p>Babies yawn; animals yawn. All vertebra yawns. We think fish yawn. It is a behavior that has remained so consistent throughout evolution that it implies that it is somehow very helpful to survival. If racoons yawn and dolphins yawn and humans yawn, then—like sleep—there must be something in our DNA that for some reason this has kept us alive.</p>
+
+        <h2>Does the body take in more oxygen when we yawn?</h2>
+
+        <p>I think it has little to do with oxygen. There has been some research that looked at altered oxygenation for people who yawn and there was little evidence that the oxygen level had changed.</p>
+
+        <h2>Why do we yawn?</h2>
+
+        <p>Yawning occurs prior to and in anticipation of a near immediate change from a low activity state to a high activity state. It is likely that the magnitude of the anticipated change in activity, consciously or unconsciously, triggers it. An example of this is drowsily watching TV on the sofa late at night. Yawning may occur then because your brain anticipates that you are going to get up and go to bed, which is a massive departure from the drowsy state you are in while passively watching TV on the couch. In this case, yawning is your brain telling you, "GO TO SLEEP!" </p>
+        <p>Another example is yawning right when you wake up. Maybe you woke up before your body was ready to wake up. Your brain is pulling you back to sleep, but the day is pulling you to wake up. Your brain anticipates the inevitability of the day, and yawns in anticipation of getting up and starting your morning routine. In all these cases, yawning precedes an anticipated change from a relatively low activity or drowsy state to a relatively higher activity state. </p>
+
+        <h2>What about contagious yawning?</h2>
+
+        <p>We can all agree that yawning is contagious.</p>
+        <p>Contagious yawning is a concept written about in different cultures throughout history. </p>
+        <p id="popup_trigger">Humanity has observed it independently at multiple times. I believe that contagious yawning is an empathic behavior. I define empathy, in this case, as the ability to approximate someone else's emotional state in ourselves. We may be aware of empathy as it is happening and be able to use empathy to intellectually understand another person's emotional state. But empathy need not be a conscious state. Empathy is thought to be a way to learn. </p>
+        <p>For example, children learn from parents. The most important lessons a parent can impart are those that occur when a parent is emotional: fear, anger, joy, laughter. What to run from and what to run to, those are the most fundamental lessons. A child identifies and codes these lessons with empathy, by feeling what a parent is feeling. </p>
+
+        <p>I think yawning is an example of this process and it makes sense in this context. If yawning occurs in preparation of a change in activity level, from low to very high activity, we should be aware when that is happening around us. A child would empathically yawn when their parent yawns, because something is about to happen that is important. They are about to enter sleep or exit sleep, which are moments of greatest vulnerability. </p>
+        <p>For early humans and animals, they may need to transition from sleep to action immediately. If a child sees that yawn and empathically yawns themselves, they are more likely to learn from the behaviors their parents take to survive the impending attack. Similarly, if early animals and early humans yawned while quietly stalking their prey and before ambushing their dinner with rocks, this is a moment where empathic yawning marks the moment as a learning moment.</p>
+    </section>
+    <section id="right_gutter">
+        <div id="wide_skyscraper">
+            <img src="/rreal_tacos_ad.webp">
+        </div>
+    </section>
+</section>
+
+<h2 id="survey_link">Please fill out this <a href="https://forms.gle/V5hCenNPJu9nGa5R6" target="_self">form</a> after reading.</h2>
+
+<div id="full_banner" class="sticky">
+    <img src="/warm_waves_coffee_ad.webp">
+</div>
+
+
+<footer>Article from NEWS@TheU - https://news.miami.edu/stories/2025/05/why-do-we-yawn.html</footer>
+
+<dialog id="popup" closedby="any">
+    <div id="square_popup">
+        <img src="/pho_house_ad.webp">
+    </div>
+</dialog>
+
+<script>
+    const observer = new IntersectionObserver((entries, observer) => {
+        if (entries[0].isIntersecting) {
+            // popup time
+            document.getElementById('popup').showModal()
+            observer.unobserve(document.getElementById('popup_trigger'))
+        }
+    })
+
+    observer.observe(document.getElementById('popup_trigger'))
+</script>
+
+</body>
+</html>
