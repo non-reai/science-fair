@@ -83,7 +83,8 @@ dialog[open] {
     outline: 0;
     padding: 0;
     border: 1px grey solid;
-    height: 500px;
+    height: 325px;
+    aspect-ratio: 1 / 1;
     overflow: hidden;
     img {
         display: block;
