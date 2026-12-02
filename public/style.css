@@ -24,7 +24,7 @@ body:has(dialog[open]) {
 }
 
 #left_gutter {
-    width: 400px;
+    width: 20vw;
 }
 
 #right_gutter {
@@ -100,6 +100,10 @@ footer {
     color: white;
     height: 100px;
     text-align: center;
+}
+
+#large_rectangle img {
+    border: solid 1px grey;
 }
 
 * {
